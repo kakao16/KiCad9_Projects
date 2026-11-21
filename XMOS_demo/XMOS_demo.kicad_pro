@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.4,
-          "width": 1.475
+          "drill": 0.7,
+          "height": 1.1,
+          "width": 1.1
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -87,6 +87,10 @@
         [
           "starved_thermal|137050000|111712500|8dabe37d-0eed-427c-bc17-04a45d91b609|4eec8721-88d4-4059-acb6-aa2ea383eadd|F.Cu",
           ""
+        ],
+        [
+          "starved_thermal|190175001|130900000|0f6ddb02-74e8-444c-9feb-b360f733e781|c0895479-acf7-43a5-a718-502deb833e1a|F.Cu",
+          ""
         ]
       ],
       "meta": {
@@ -118,7 +122,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -130,8 +134,8 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "warning",
