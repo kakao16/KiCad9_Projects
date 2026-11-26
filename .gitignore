@@ -2,3 +2,5 @@
 *cache
 *.raw
 *.log
+XMOS_demo/gerber.zip
+/XMOS_demo/gerber
