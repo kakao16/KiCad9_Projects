@@ -7902,13 +7902,13 @@
 			)
 		)
 	)
-	(footprint "_Package_QFN:QFN-60_7x7mm_P0.4mm_EP_ThermalVias_PowerBars"
+	(footprint "_QFN:QFN-60_7x7mm_P0.4mm_EP_ThermalVias_PowerBars"
 		(layer "F.Cu")
 		(uuid "2459ecda-38c2-412c-a96b-b6d9b02315c0")
 		(at 172.4025 119.9 -90)
 		(descr "QFN , 60 pins, 7.0 x 7.0mm, pitch 0.4mm, EP 3.6 x 3.6mm with thermal vias, power bars 3.6 x 0.6mm")
 		(property "Reference" "U1"
-			(at 3.3 -5.3975 180)
+			(at 0 -5.15 270)
 			(layer "F.SilkS")
 			(uuid "b3b12cde-9f0c-4db1-9bda-a4d1f1151357")
 			(effects
@@ -7919,7 +7919,7 @@
 			)
 		)
 		(property "Value" "U316-1024-QF60B"
-			(at 0 5.15 90)
+			(at 0 5.15 270)
 			(layer "F.Fab")
 			(uuid "80e9a005-6840-42f0-bdd2-46d7ba12a728")
 			(effects
@@ -7930,7 +7930,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.xmos.com/documentation/XM-014429-PC/pdf/XU316-1024-QF60B.pdf"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "978a7bda-0aaf-4c00-9f4e-7015b518fcc8")
@@ -7942,7 +7942,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "deb17cba-4b24-4635-99e0-3e7e102f2ee5")
@@ -7958,7 +7958,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2605bdc1-b6f8-4aa4-bda9-022fdfd5ef4d")
+			(uuid "2707ba44-46e0-4162-a6f0-f5462d44a28d")
 			(effects
 				(font
 					(size 1 1)
@@ -7978,7 +7978,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "2a458a69-2a65-4b28-86b3-f7bb435c9356")
+			(uuid "8a75048f-e4ca-4db2-864b-1eecc1b3aed1")
 		)
 		(fp_line
 			(start -3.2 3.65)
@@ -7988,7 +7988,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "3fb8c2e4-339b-4c1d-b0f4-3b6e1a09cbf5")
+			(uuid "2df1faa1-a172-4bd0-b1ef-c17e67c934e0")
 		)
 		(fp_line
 			(start 3.2 3.65)
@@ -7998,7 +7998,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "666a1b5b-fb0f-48e2-bc76-22d72b58801e")
+			(uuid "7c1bdb37-27a6-4142-8515-2c98c5bff9de")
 		)
 		(fp_line
 			(start 3.65 3.65)
@@ -8008,7 +8008,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "4db124c9-9953-4ec3-9e4b-adcb56cf43e5")
+			(uuid "15e8ad06-3672-41c1-aad8-689de9133061")
 		)
 		(fp_line
 			(start -3.2 -3.65)
@@ -8018,7 +8018,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "35c17efa-85c5-4c39-b0dc-4e028e21daa9")
+			(uuid "dbcc0285-d15d-4214-b344-2598ee3420d9")
 		)
 		(fp_line
 			(start 3.2 -3.65)
@@ -8028,7 +8028,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "f54d31bc-23d7-458a-89de-b81fb3bf5398")
+			(uuid "c1b80602-b781-4a89-adde-de2b413fde59")
 		)
 		(fp_line
 			(start 3.65 -3.65)
@@ -8038,7 +8038,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "44d28c02-c6d0-4abf-bb35-d837fbdae1c5")
+			(uuid "eb82d753-5d02-4244-84a0-70e3d6204517")
 		)
 		(fp_line
 			(start -4.15 4.15)
@@ -8048,7 +8048,7 @@
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "5b5f0414-b23d-4247-a7ee-61126469d7f8")
+			(uuid "92f5cfe3-b1bc-4d72-b276-874e283e438d")
 		)
 		(fp_line
 			(start 4.15 4.15)
@@ -8058,7 +8058,7 @@
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "59222981-c2bb-4f3e-a3b4-1dd8939a8aad")
+			(uuid "b28b7541-8bff-4091-ae96-fae0eecca1d0")
 		)
 		(fp_line
 			(start -4.15 -4.15)
@@ -8068,7 +8068,7 @@
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "1a9276fb-674a-433c-868d-11a8c0e77b56")
+			(uuid "25d9d945-e677-49d8-9b9e-0b6e6f3cf6dd")
 		)
 		(fp_line
 			(start 4.15 -4.15)
@@ -8078,7 +8078,7 @@
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "b33589d1-a9a9-4780-8c97-7dcc3222eba0")
+			(uuid "498ef060-1132-4ed7-a2b8-f504e527d71d")
 		)
 		(fp_line
 			(start -3.5 3.5)
@@ -8088,7 +8088,7 @@
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "1637d1ce-667a-4e9b-a644-5017a14f7a05")
+			(uuid "f7b788c1-d87d-4a6d-8415-98b4593f710a")
 		)
 		(fp_line
 			(start 3.5 3.5)
@@ -8098,7 +8098,7 @@
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "c9701967-8fb1-4d52-8c49-2eaa67bf5e2f")
+			(uuid "449654a8-fecb-4c9e-9414-bba7c3f738ff")
 		)
 		(fp_line
 			(start -3.5 -2.5)
@@ -8108,7 +8108,7 @@
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "87e587b0-7ccb-49ff-9b4e-2dfda16c975c")
+			(uuid "0e29a210-10a3-49cd-9144-30687ab74cf1")
 		)
 		(fp_line
 			(start -2.5 -3.5)
@@ -8118,7 +8118,7 @@
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "8d8827ba-ea5c-4b08-a4ed-def6ba486a13")
+			(uuid "95b0e4f5-8f0b-474c-abaa-ee2cbaad883c")
 		)
 		(fp_line
 			(start 3.5 -3.5)
@@ -8128,10 +8128,10 @@
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "be0c5cc1-72b6-4701-b4a8-3064870715c5")
+			(uuid "869e7230-32e1-4cd6-a8d9-17106af89f73")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "70b013ae-daf2-422c-bdb3-475b9c5d5a4d")
 			(effects
@@ -8141,117 +8141,133 @@
 				)
 			)
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -1.35 -1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "4a17305d-f787-43e9-ac5f-c721cbf666d5")
+			(uuid "0e994efc-3e40-4b5a-bbd1-f5e58d5df35e")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -1.35 -0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "5622564c-6d6d-4b50-8dd9-dd0ba89b1a6b")
+			(uuid "8252009a-ec5c-41d2-8cab-7f8105230a23")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -1.35 0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "8f41146a-7125-48d5-aeec-b48fb63d7a59")
+			(uuid "9ac7d854-bd19-4251-af7c-5b815e075398")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -1.35 1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "2c4222da-86a2-4369-baef-cb6b0f3b385f")
+			(uuid "e5baa1bb-1fbb-4307-b83c-84422b298521")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -0.45 -1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "d41d5176-8ffe-4d83-be9c-191a6921e91f")
+			(uuid "60405019-6764-4ea2-a4ef-1eb2e515f7f6")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -0.45 -0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "946aa9da-d31d-4750-9987-10b17fb0797d")
+			(uuid "8f666ee7-2b67-4267-93d0-76e6d9791517")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -0.45 0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "f6168101-478f-4b73-a1a3-78e8569f1d89")
+			(uuid "eb82c89e-a576-4784-973e-3d90715b5c33")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at -0.45 1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "b961fe79-6c25-4327-b718-9f9957d2c3fb")
+			(uuid "e7773f29-e8dc-4154-a25c-05c4411f6f8c")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 0.45 -1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "a86ed8de-4b44-4294-b04f-0c3e34dce15a")
+			(uuid "169130f0-ab45-4c71-9f60-de6dc142234a")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 0.45 -0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "f1837b8e-90f7-4a68-80cf-a77cc0d3c894")
+			(uuid "d47209b5-7ed9-42cc-8b1a-07a29718c2b5")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 0.45 0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "22425f67-5c51-4c0c-9c29-5bae5ffc90f7")
+			(uuid "ebeb6472-5bfd-496c-8814-8b4206962848")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 0.45 1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "16794a44-794e-4521-a86c-f54b0e4c191d")
+			(uuid "61bd0fc2-1d77-40bb-a946-72ead59a9c3a")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 1.35 -1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "c84283b1-06ca-4ace-8beb-d6f12e535e29")
+			(uuid "aedd1dee-1373-43fe-92df-e8057ab8806d")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 1.35 -0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "e8100658-4b98-4875-a721-5fec2cc8bcd4")
+			(uuid "9fbc0b7a-64ba-4655-9d70-bef400631e32")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 1.35 0.45 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "e1495fce-173d-45d8-8d4d-3a9c986b6078")
+			(uuid "690cb075-4ffb-485e-8d85-c729dbef9349")
 		)
-		(pad "" smd rect
+		(pad "" smd roundrect
 			(at 1.35 1.35 270)
-			(size 0.15 0.15)
+			(size 0.75 0.75)
 			(layers "F.Paste")
+			(roundrect_rratio 0.25)
 			(thermal_bridge_angle 45)
-			(uuid "1dbd21d5-ff33-461f-9a21-bba1292fc9fd")
+			(uuid "db97fc81-7111-4bea-aeca-f78313d4e8b4")
 		)
 		(pad "1" smd oval
 			(at -3.425 -2.8)
@@ -8863,7 +8879,6 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
 			(uuid "4f6b5306-fbcb-4d34-b463-5cb9bf587bcb")
 		)
 		(pad "61" thru_hole circle
@@ -8876,8 +8891,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "e66c2375-6855-47c0-8555-29e9eb490ca3")
+			(uuid "4f6b5306-fbcb-4d34-b463-5cb9bf587bcb")
 		)
 		(pad "61" smd rect
 			(at -2.5 0 270)
@@ -8886,7 +8900,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "0c0f565b-8fb0-426a-aee9-6aa7b4510804")
+			(uuid "4f6b5306-fbcb-4d34-b463-5cb9bf587bcb")
 		)
 		(pad "61" thru_hole circle
 			(at -2.5 1.5 270)
@@ -8898,8 +8912,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "49e18707-8600-4e37-a246-aa2adf7f2eb0")
+			(uuid "4f6b5306-fbcb-4d34-b463-5cb9bf587bcb")
 		)
 		(pad "62" thru_hole circle
 			(at -1.5 2.5 180)
@@ -8911,7 +8924,6 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
 			(uuid "7e8f6640-b0bd-4e29-b6b3-546f032f0a34")
 		)
 		(pad "62" thru_hole circle
@@ -8924,8 +8936,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "7a9d8c34-abc7-4997-9429-4c9ec199ca50")
+			(uuid "7e8f6640-b0bd-4e29-b6b3-546f032f0a34")
 		)
 		(pad "62" smd rect
 			(at 0 2.5)
@@ -8934,7 +8945,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "5332c38e-77bc-4270-ba09-8f643f7c093c")
+			(uuid "7e8f6640-b0bd-4e29-b6b3-546f032f0a34")
 		)
 		(pad "62" thru_hole circle
 			(at 1.5 2.5 180)
@@ -8946,8 +8957,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "84923e00-1c7b-4134-8a23-6c447ee28fab")
+			(uuid "7e8f6640-b0bd-4e29-b6b3-546f032f0a34")
 		)
 		(pad "63" thru_hole circle
 			(at 2.5 -1.5 90)
@@ -8959,7 +8969,6 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
 			(uuid "c6535332-328a-4253-8041-191e3ca51bb0")
 		)
 		(pad "63" thru_hole circle
@@ -8972,8 +8981,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "ada1bd24-05ef-4bf7-b76f-cc276f40e047")
+			(uuid "c6535332-328a-4253-8041-191e3ca51bb0")
 		)
 		(pad "63" smd rect
 			(at 2.5 0 270)
@@ -8982,7 +8990,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "54dcec34-59c9-472f-907b-9c5e83573d9e")
+			(uuid "c6535332-328a-4253-8041-191e3ca51bb0")
 		)
 		(pad "63" thru_hole circle
 			(at 2.5 1.525 90)
@@ -8994,8 +9002,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "190d438a-b88f-485d-ac1a-ba685d1d2344")
+			(uuid "c6535332-328a-4253-8041-191e3ca51bb0")
 		)
 		(pad "64" thru_hole circle
 			(at -1.5 -2.5 180)
@@ -9007,7 +9014,6 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
 			(uuid "f492ed92-82f6-4327-bde9-ef46a482c232")
 		)
 		(pad "64" thru_hole circle
@@ -9020,8 +9026,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "fad2abaf-45e3-46cb-a0c3-be990eb90acd")
+			(uuid "f492ed92-82f6-4327-bde9-ef46a482c232")
 		)
 		(pad "64" smd rect
 			(at 0 -2.5)
@@ -9030,7 +9035,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "3684be1e-a17b-4d28-bb9d-cbcc66d8ceb5")
+			(uuid "f492ed92-82f6-4327-bde9-ef46a482c232")
 		)
 		(pad "64" thru_hole circle
 			(at 1.5 -2.5 180)
@@ -9042,8 +9047,7 @@
 			(net 1 "P0V9")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(thermal_bridge_angle 0)
-			(uuid "284b0ce9-6c26-487b-b540-ca0da634dea8")
+			(uuid "f492ed92-82f6-4327-bde9-ef46a482c232")
 		)
 		(pad "65" thru_hole circle
 			(at -0.9 -0.9 180)
@@ -9055,7 +9059,6 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
 			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
@@ -9068,8 +9071,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "f2b36e84-266d-4743-a2a3-5a20fe636d79")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at -0.9 0.9 180)
@@ -9081,8 +9083,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "6f2ae67e-67e8-4d7b-9e37-c197f2f04e68")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0 -0.9 180)
@@ -9094,8 +9095,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "521244f6-6c33-4445-9f6c-610301c8cdcf")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0 0 180)
@@ -9107,8 +9107,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "86d34aec-8a34-4243-955d-384cb7943491")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" smd rect
 			(at 0 0 270)
@@ -9118,7 +9117,7 @@
 			(pinfunction "GND")
 			(pintype "power_in")
 			(thermal_bridge_angle 45)
-			(uuid "63eec948-b1cd-4769-b44c-692179cc8c97")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0 0.9 180)
@@ -9130,8 +9129,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "724e7bfa-c2f4-4a37-bd2a-5b610d2815de")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0.9 -0.9 180)
@@ -9143,8 +9141,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "c1d92433-31e8-4e52-8279-9d7ff78d38c6")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0.9 0 180)
@@ -9156,8 +9153,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "813582ff-ced7-4881-9d19-5135078b5407")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(pad "65" thru_hole circle
 			(at 0.9 0.9 180)
@@ -9169,8 +9165,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(zone_connect 2)
-			(uuid "89d82aac-dfcf-47d1-946c-dd7553a4cb4d")
+			(uuid "aad0b912-4f9f-4c30-91f6-18b3609e0cd3")
 		)
 		(embedded_fonts no)
 		(model "C:/Users/kakao/Documents/KiCad/KiCadLib/3dmodels/_QFN/QFN-60_7x7mm_P0.4mm_EP_ThermalVias_PowerBars.step"
@@ -24707,7 +24702,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
-		(path "/82ce7187-f0cb-4a8a-9f6c-b1803f49d1ca/fac3b05f-a308-4c7a-8b83-3f80b51840b9")
+		(path "/82ce7187-f0cb-4a8a-9f6c-b1803f49d1ca/fee8dcfb-b365-4fe0-b54a-58dfd26eddc4")
 		(sheetname "/Audio Out/")
 		(sheetfile "audio_out.kicad_sch")
 		(attr smd)

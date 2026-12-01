@@ -4086,28 +4086,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "2a98d9b7-a48e-4784-87c5-52566a457290")
+			(uuid "2a98d9b7-a48e-4784-87c5-52566a457291")
 		)
 		(pin "5"
 			(uuid "b91fe185-bbd1-45c3-a79b-444bb70175f3")
 		)
 		(pin "8"
-			(uuid "1a5183e4-b47a-4849-af06-75697e876b64")
+			(uuid "1a5183e4-b47a-4849-af06-75697e876b65")
 		)
 		(pin "3"
-			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b2")
+			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b3")
 		)
 		(pin "4"
 			(uuid "74a121ef-1517-4d9a-aa51-6d3e2dff08c8")
 		)
 		(pin "1"
-			(uuid "caa11052-c665-4ec9-89cb-c7f558e65108")
+			(uuid "caa11052-c665-4ec9-89cb-c7f558e65109")
 		)
 		(pin "6"
-			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6a")
+			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6b")
 		)
 		(pin "2"
-			(uuid "48b7bef9-64a0-485c-b5b6-2e924e61667d")
+			(uuid "48b7bef9-64a0-485c-b5b6-2e924e61667e")
 		)
 		(instances
 			(project "XMOS_demo"
@@ -5954,28 +5954,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "2a98d9b7-a48e-4784-87c5-52566a457290")
+			(uuid "2a98d9b7-a48e-4784-87c5-52566a457292")
 		)
 		(pin "5"
-			(uuid "b91fe185-bbd1-45c3-a79b-444bb70175f3")
+			(uuid "b91fe185-bbd1-45c3-a79b-444bb70175f4")
 		)
 		(pin "8"
-			(uuid "1a5183e4-b47a-4849-af06-75697e876b64")
+			(uuid "1a5183e4-b47a-4849-af06-75697e876b66")
 		)
 		(pin "3"
-			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b2")
+			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b4")
 		)
 		(pin "4"
-			(uuid "74a121ef-1517-4d9a-aa51-6d3e2dff08c8")
+			(uuid "74a121ef-1517-4d9a-aa51-6d3e2dff08c9")
 		)
 		(pin "1"
-			(uuid "caa11052-c665-4ec9-89cb-c7f558e65108")
+			(uuid "caa11052-c665-4ec9-89cb-c7f558e6510a")
 		)
 		(pin "6"
-			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6a")
+			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6c")
 		)
 		(pin "2"
-			(uuid "48b7bef9-64a0-485c-b5b6-2e924e61667d")
+			(uuid "48b7bef9-64a0-485c-b5b6-2e924e61667f")
 		)
 		(instances
 			(project "XMOS_demo"
@@ -6527,28 +6527,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "2a98d9b7-a48e-4784-87c5-52566a457290")
+			(uuid "2a98d9b7-a48e-4784-87c5-52566a457293")
 		)
 		(pin "5"
-			(uuid "b91fe185-bbd1-45c3-a79b-444bb70175f3")
+			(uuid "b91fe185-bbd1-45c3-a79b-444bb70175f5")
 		)
 		(pin "8"
-			(uuid "1a5183e4-b47a-4849-af06-75697e876b64")
+			(uuid "1a5183e4-b47a-4849-af06-75697e876b67")
 		)
 		(pin "3"
-			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b2")
+			(uuid "3f05ab52-7a3b-45d5-a0fc-157f8d3485b5")
 		)
 		(pin "4"
-			(uuid "74a121ef-1517-4d9a-aa51-6d3e2dff08c8")
+			(uuid "74a121ef-1517-4d9a-aa51-6d3e2dff08ca")
 		)
 		(pin "1"
-			(uuid "caa11052-c665-4ec9-89cb-c7f558e65108")
+			(uuid "caa11052-c665-4ec9-89cb-c7f558e6510b")
 		)
 		(pin "6"
-			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6a")
+			(uuid "ef72342f-0119-4515-84d4-aa04d8b71b6d")
 		)
 		(pin "2"
-			(uuid "48b7bef9-64a0-485c-b5b6-2e924e61667d")
+			(uuid "48b7bef9-64a0-485c-b5b6-2e924e616680")
 		)
 		(instances
 			(project "XMOS_demo"
@@ -6767,28 +6767,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ea")
+			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3eb")
 		)
 		(pin "2"
-			(uuid "bc16449f-6c27-42ab-b283-4481758574d9")
+			(uuid "bc16449f-6c27-42ab-b283-4481758574da")
 		)
 		(pin "8"
-			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89506")
+			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89507")
 		)
 		(pin "3"
-			(uuid "d432c91f-46e9-4198-ad63-741d449575ac")
+			(uuid "d432c91f-46e9-4198-ad63-741d449575ad")
 		)
 		(pin "1"
-			(uuid "515bd093-b20d-422c-83f1-a7ec315493ee")
+			(uuid "515bd093-b20d-422c-83f1-a7ec315493ef")
 		)
 		(pin "6"
-			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec1")
+			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec2")
 		)
 		(pin "7"
-			(uuid "5eb20430-e666-4e92-b909-ecc660f45c80")
+			(uuid "5eb20430-e666-4e92-b909-ecc660f45c81")
 		)
 		(pin "4"
-			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b0")
+			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b1")
 		)
 		(instances
 			(project "XMOS_demo"
@@ -8139,28 +8139,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ea")
+			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ec")
 		)
 		(pin "2"
-			(uuid "bc16449f-6c27-42ab-b283-4481758574d9")
+			(uuid "bc16449f-6c27-42ab-b283-4481758574db")
 		)
 		(pin "8"
-			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89506")
+			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89508")
 		)
 		(pin "3"
-			(uuid "d432c91f-46e9-4198-ad63-741d449575ac")
+			(uuid "d432c91f-46e9-4198-ad63-741d449575ae")
 		)
 		(pin "1"
-			(uuid "515bd093-b20d-422c-83f1-a7ec315493ee")
+			(uuid "515bd093-b20d-422c-83f1-a7ec315493f0")
 		)
 		(pin "6"
-			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec1")
+			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec3")
 		)
 		(pin "7"
-			(uuid "5eb20430-e666-4e92-b909-ecc660f45c80")
+			(uuid "5eb20430-e666-4e92-b909-ecc660f45c82")
 		)
 		(pin "4"
-			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b0")
+			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b2")
 		)
 		(instances
 			(project "XMOS_demo"
@@ -8225,28 +8225,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ea")
+			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ed")
 		)
 		(pin "2"
-			(uuid "bc16449f-6c27-42ab-b283-4481758574d9")
+			(uuid "bc16449f-6c27-42ab-b283-4481758574dc")
 		)
 		(pin "8"
-			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89506")
+			(uuid "504cfdcb-ce73-4680-aa95-cafbf6a89509")
 		)
 		(pin "3"
-			(uuid "d432c91f-46e9-4198-ad63-741d449575ac")
+			(uuid "d432c91f-46e9-4198-ad63-741d449575af")
 		)
 		(pin "1"
-			(uuid "515bd093-b20d-422c-83f1-a7ec315493ee")
+			(uuid "515bd093-b20d-422c-83f1-a7ec315493f1")
 		)
 		(pin "6"
-			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec1")
+			(uuid "ca8c518a-7d08-4455-b47a-984742e4dec4")
 		)
 		(pin "7"
-			(uuid "5eb20430-e666-4e92-b909-ecc660f45c80")
+			(uuid "5eb20430-e666-4e92-b909-ecc660f45c83")
 		)
 		(pin "4"
-			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b0")
+			(uuid "adc8b58f-e79f-43fa-bcc2-bbd914f482b3")
 		)
 		(instances
 			(project "XMOS_demo"

@@ -15269,7 +15269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "_Package_QFN:QFN-60_7x7mm_P0.4mm_EP_ThermalVias_PowerBars"
+		(property "Footprint" "_QFN:QFN-60_7x7mm_P0.4mm_EP_ThermalVias_PowerBars"
 			(at 182.88 63.5 0)
 			(effects
 				(font
