@@ -1576,7 +1576,7 @@
 	)
 	(text "MOUNT EITHER FILM OR NP0 CAPACITORS"
 		(exclude_from_sim no)
-		(at 131.318 64.77 0)
+		(at 132.08 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3741,6 +3741,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 195.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 195.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9d6d964a-e259-49c1-aed3-41546095b27d")
 		)
@@ -3828,6 +3846,24 @@
 			)
 		)
 		(property "MPN" "GRM31C5C1E474JE01L"
+			(at 124.46 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 124.46 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 124.46 48.26 90)
 			(effects
 				(font
@@ -3931,6 +3967,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 142.24 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 142.24 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b047ab1a-9e61-4df6-ae5a-83ba037ed666")
 		)
@@ -3992,6 +4046,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 171.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 171.45 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 171.45 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4078,6 +4150,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 151.13 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 151.13 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 151.13 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4263,6 +4353,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 124.46 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 124.46 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "92265432-3293-4b5e-95b2-a7cdd141127a")
 		)
@@ -4342,6 +4450,24 @@
 			)
 		)
 		(property "Max Voltage" "25V"
+			(at 76.2 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 76.2 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 76.2 134.62 0)
 			(effects
 				(font
@@ -4437,6 +4563,24 @@
 			)
 		)
 		(property "MPN" "GRM31C5C1E474JE01L"
+			(at 124.46 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 124.46 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 124.46 38.1 90)
 			(effects
 				(font
@@ -4580,6 +4724,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "700-MAX97220EETE+T"
+			(at 190.5 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 190.5 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "15"
 			(uuid "4c791862-f76b-45a0-8234-83dfa8568ebc")
 		)
@@ -4692,6 +4854,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 172.72 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 172.72 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f40ed018-d4cc-4526-a46b-e2b236dd06c7")
 		)
@@ -4779,6 +4959,24 @@
 			)
 		)
 		(property "MPN" "MKP2D034701M00KSSD"
+			(at 124.46 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "505-MKP2D034701M00KS "
+			(at 124.46 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 124.46 91.44 90)
 			(effects
 				(font
@@ -4882,6 +5080,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "505-MKP2D034701M00KS "
+			(at 142.24 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 142.24 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fa777e2b-848c-403a-afc4-118a71de84f0")
 		)
@@ -4969,6 +5185,24 @@
 			)
 		)
 		(property "MPN" "GRM31C5C1E474JE01L"
+			(at 124.46 33.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 124.46 33.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 124.46 33.02 90)
 			(effects
 				(font
@@ -5268,6 +5502,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "505-MKP2D034701M00KS "
+			(at 142.24 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 142.24 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8d71db7b-9187-4adb-879d-a8b466a63fe8")
 		)
@@ -5336,6 +5588,24 @@
 			)
 		)
 		(property "MPN" "SJ-3523-SMT-TR"
+			(at 266.7 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "490-SJ-3523-SMT-TR "
+			(at 266.7 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 266.7 83.82 0)
 			(effects
 				(font
@@ -5417,6 +5687,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 71.12 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 71.12 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fb95bd5c-5300-4ebc-a910-26bb1eb7404f")
 		)
@@ -5476,6 +5764,24 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 175.26 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 175.26 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 175.26 43.18 0)
 			(effects
 				(font
@@ -5644,6 +5950,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "505-MKP2D034701M00KS "
+			(at 124.46 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 124.46 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "06adb534-dfee-47b6-a7f5-56461fa35d44")
 		)
@@ -5731,6 +6055,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 76.2 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 76.2 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0a958e82-e2fa-4eb1-8efe-55b84066c25d")
 		)
@@ -5790,6 +6132,24 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 251.46 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 251.46 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 251.46 99.06 0)
 			(effects
 				(font
@@ -5885,6 +6245,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 185.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 185.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6bafd244-2753-4c61-b4f9-f0c79fb09a4f")
 		)
@@ -5946,6 +6324,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 171.45 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 171.45 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 171.45 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6058,6 +6454,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 236.22 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 236.22 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6b89b059-8f6d-42ea-95eb-a86878467379")
 		)
@@ -6153,6 +6567,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 142.24 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 142.24 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "00e56788-475d-41fe-8c63-8e045fa6df94")
 		)
@@ -6213,6 +6645,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 167.64 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 167.64 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 167.64 88.9 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6281,6 +6731,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 171.45 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 171.45 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 171.45 109.22 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6385,6 +6853,24 @@
 			)
 		)
 		(property "Max Voltage" "25V"
+			(at 76.2 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 76.2 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 76.2 83.82 0)
 			(effects
 				(font
@@ -6526,6 +7012,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 151.13 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 151.13 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "7"
 			(uuid "2a98d9b7-a48e-4784-87c5-52566a457293")
 		)
@@ -6631,6 +7135,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 226.06 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 226.06 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c14b7fa6-4366-411e-8b90-4320fa72d95d")
 		)
@@ -6691,6 +7213,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 172.72 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 172.72 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 172.72 86.36 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6759,6 +7299,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 151.13 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 151.13 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 151.13 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6851,6 +7409,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 71.12 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 71.12 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "25d3a964-a16e-4918-90ca-5a70855ecb56")
 		)
@@ -6918,6 +7494,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 167.64 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 167.64 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6b70f221-d94e-4675-bc0c-16b5b53edba7")
 		)
@@ -6978,6 +7572,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 167.64 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 167.64 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 167.64 93.98 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7072,6 +7684,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 175.26 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 175.26 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2fc71d43-c57e-46ce-b43d-a2c9242892f6")
 		)
@@ -7132,6 +7762,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 71.12 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 71.12 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 71.12 78.74 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7356,6 +8004,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 226.06 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 226.06 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "967f94a8-0675-439c-8b52-02517b10ad1c")
 		)
@@ -7443,6 +8109,24 @@
 			)
 		)
 		(property "MPN" "GRM31C5C1E474JE01L"
+			(at 142.24 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 142.24 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 142.24 45.72 90)
 			(effects
 				(font
@@ -7669,6 +8353,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 76.2 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 76.2 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "23cbd26d-dbbe-4178-8e7f-118ef5ee09ea")
 		)
@@ -7756,6 +8458,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 76.2 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 76.2 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8268b091-6771-42c1-aa88-22ddb6ce32d3")
 		)
@@ -7816,6 +8536,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 71.12 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 71.12 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 71.12 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7902,6 +8640,24 @@
 			)
 		)
 		(property "Max Voltage" "25V"
+			(at 76.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 76.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 76.2 93.98 0)
 			(effects
 				(font
@@ -7997,6 +8753,24 @@
 			)
 		)
 		(property "MPN" "GRM31C5C1E474JE01L"
+			(at 142.24 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "81-GRM31C5C1E474JE1L "
+			(at 142.24 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 142.24 55.88 90)
 			(effects
 				(font
@@ -8138,6 +8912,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 171.45 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 171.45 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "5"
 			(uuid "f74a6fb0-7687-43db-8bf0-da34867af3ec")
 		)
@@ -8217,6 +9009,24 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 151.13 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 151.13 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 151.13 109.22 90)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -772,6 +772,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 27.94 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 27.94 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b08aa006-8476-4e2b-8767-0b3c1f135f76")
 		)
@@ -831,6 +849,24 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 68.58 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 68.58 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 68.58 134.62 0)
 			(effects
 				(font
@@ -969,6 +1005,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 48.26 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 48.26 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8487c3e2-ce6a-429f-8dd7-03766b4e29cb")
 		)
@@ -1028,6 +1082,24 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 38.1 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 38.1 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 38.1 127 0)
 			(effects
 				(font
@@ -1103,6 +1175,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 17.78 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 17.78 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f0be9a10-aec4-45fa-9667-a8e865f94f0c")
 		)
@@ -1162,6 +1252,24 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 68.58 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 68.58 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 68.58 129.54 0)
 			(effects
 				(font
@@ -1234,6 +1342,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 68.58 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 68.58 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "XMOS_demo"
 				(path "/0a855fb0-ca19-4770-811e-70d8770d7fdd"
@@ -1290,6 +1416,24 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 68.58 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 68.58 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 68.58 144.78 0)
 			(effects
 				(font

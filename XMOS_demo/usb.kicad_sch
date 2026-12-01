@@ -3652,6 +3652,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 210.82 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 210.82 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6bbc50f5-691c-4bb8-8204-73d15b4808c5")
 		)
@@ -3730,6 +3748,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "875-MI0603M121R-10 "
+			(at 127 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 127 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "fc6b95e4-4400-4f43-b323-6342b0924e1d")
 		)
@@ -3789,6 +3825,24 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 81.28 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 81.28 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 81.28 55.88 0)
 			(effects
 				(font
@@ -3858,6 +3912,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 96.52 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 96.52 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 96.52 83.82 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3990,6 +4062,24 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 76.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "179-UJ20CHGTHP16TR "
+			(at 76.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 76.2 93.98 0)
 			(effects
 				(font
@@ -4251,6 +4341,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "595-TPD3S014DBVR "
+			(at 172.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 172.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "88d62da4-3350-4b25-8ea8-9224dc895a45")
 		)
@@ -4407,6 +4515,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 251.46 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 251.46 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f6c79a24-a8f7-4fc3-8dbb-f8cfa60d2120")
 		)
@@ -4478,6 +4604,24 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 238.76 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 238.76 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 238.76 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4684,6 +4828,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 251.46 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 251.46 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "71768616-fa16-4ef3-a83e-179a5f8fdb1d")
 		)
@@ -4771,6 +4933,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 119.38 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 119.38 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6ec5ff8d-f30d-449e-bf28-e5b7373bb1a7")
 		)
@@ -4850,6 +5030,24 @@
 			)
 		)
 		(property "Max Voltage" "16V"
+			(at 137.16 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 137.16 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 137.16 83.82 0)
 			(effects
 				(font
@@ -5117,6 +5315,24 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 259.08 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 259.08 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 259.08 71.12 0)
 			(effects
 				(font
@@ -5452,6 +5668,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 238.76 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 238.76 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "370c68f1-fd66-4d96-ae9b-535e0d245774")
 		)
@@ -5578,6 +5812,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 157.48 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 157.48 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 157.48 78.74 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5786,6 +6038,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 228.6 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 228.6 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7d2913a3-7343-4a3a-9614-a66da735973c")
 		)
@@ -5843,6 +6113,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 101.6 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 101.6 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 101.6 78.74 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5911,6 +6199,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 101.6 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 101.6 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 101.6 86.36 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6044,6 +6350,24 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 66.04 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 66.04 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 66.04 58.42 0)
 			(effects
 				(font
@@ -6187,6 +6511,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 200.66 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 200.66 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3ca6f593-8fd6-4327-8506-1aa925b94f32")
 		)
@@ -6247,6 +6589,24 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 66.04 48.26 0)
 			(effects
 				(font

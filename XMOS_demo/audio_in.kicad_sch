@@ -2493,6 +2493,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 162.56 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 162.56 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0fdabea9-6818-465d-9968-e400527018b9")
 		)
@@ -2580,6 +2598,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 162.56 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 162.56 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1a62c987-f3d1-4e00-896b-6f1a543de829")
 		)
@@ -2640,6 +2676,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 43.18 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 43.18 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 43.18 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2772,6 +2826,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 172.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 172.72 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 172.72 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3043,6 +3115,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 134.62 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 134.62 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e6431504-b03d-4619-84f6-810bca74dfe9")
 		)
@@ -3103,6 +3193,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 172.72 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 172.72 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 172.72 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3189,6 +3297,24 @@
 			)
 		)
 		(property "Max Voltage" "25V"
+			(at 182.88 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 182.88 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 182.88 124.46 0)
 			(effects
 				(font
@@ -3349,6 +3475,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 182.88 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 182.88 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b4b1feda-78f6-436d-8c2e-afa79e60f559")
 		)
@@ -3428,6 +3572,24 @@
 			)
 		)
 		(property "Max Voltage" "16V"
+			(at 35.56 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 35.56 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 35.56 132.08 0)
 			(effects
 				(font
@@ -3626,6 +3788,24 @@
 			)
 		)
 		(property "Description" "Single Single-Supply, Rail-to-Rail Operational Amplifier, MicroAmplifier Series, SOT-23-5"
+			(at 154.94 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "595-OPA340NA/3K "
+			(at 154.94 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 154.94 53.34 0)
 			(effects
 				(font
@@ -3860,6 +4040,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 60.96 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 60.96 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bb61e8d7-cd23-4353-918d-13c1242b45ba")
 		)
@@ -3920,6 +4118,24 @@
 			)
 		)
 		(property "Description" "Single Single-Supply, Rail-to-Rail Operational Amplifier, MicroAmplifier Series, SOT-23-5"
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "595-OPA340NA/250G4 "
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 154.94 129.54 0)
 			(effects
 				(font
@@ -4089,6 +4305,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 66.04 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 66.04 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "742a94f9-2e34-41d8-bce4-143e81813f11")
 		)
@@ -4149,6 +4383,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 43.18 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 43.18 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 43.18 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4235,6 +4487,24 @@
 			)
 		)
 		(property "Max Voltage" "16V"
+			(at 50.8 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 50.8 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 50.8 160.02 0)
 			(effects
 				(font
@@ -4395,6 +4665,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 50.8 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 50.8 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1261bf88-4074-4201-8861-3afd5576f85d")
 		)
@@ -4454,6 +4742,24 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 144.78 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 144.78 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 144.78 109.22 0)
 			(effects
 				(font
@@ -4745,6 +5051,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 81.28 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 81.28 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d2399347-4609-48f3-8a47-2036a38923c0")
 		)
@@ -4880,6 +5204,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 195.58 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 195.58 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c5ac34ec-5e95-4002-b590-40f494215406")
 		)
@@ -4950,6 +5292,24 @@
 			)
 		)
 		(property "MPN" "MJ-3523-SMT-TR"
+			(at 109.22 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "490-MJ-3523-SMT-TR "
+			(at 109.22 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 109.22 83.82 0)
 			(effects
 				(font
@@ -5095,6 +5455,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 134.62 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 134.62 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3e1ac47c-3674-4c42-9149-739b0a35be64")
 		)
@@ -5154,6 +5532,24 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 144.78 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 144.78 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 144.78 93.98 0)
 			(effects
 				(font
@@ -5359,6 +5755,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 170.18 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 170.18 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0798cbd9-8b30-4703-bee2-3b460a140a64")
 		)
@@ -5511,6 +5925,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 35.56 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 35.56 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "eb93287d-d9dd-4b94-806e-2c54a38ff286")
 		)
@@ -5598,6 +6030,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" ""
+			(at 71.12 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 71.12 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "73681bd0-48bf-4d50-8db1-bcd8eae19ee6")
 		)
@@ -5658,6 +6108,24 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 172.72 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 172.72 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
+			(at 172.72 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5799,6 +6267,24 @@
 				(hide yes)
 			)
 		)
+		(property "SPN1" "595-OPA340NA/3K "
+			(at 172.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
+			(at 172.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "80b63a55-72ad-4b49-b032-4ce2d9c7ddbc")
 		)
@@ -5888,6 +6374,24 @@
 			)
 		)
 		(property "Max Voltage" "16V"
+			(at 205.74 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" ""
+			(at 205.74 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" ""
 			(at 205.74 104.14 0)
 			(effects
 				(font
@@ -6161,6 +6665,24 @@
 			)
 		)
 		(property "MPN" "MJ-3523-SMT-TR"
+			(at 109.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN1" "490-MJ-3523-SMT-TR "
+			(at 109.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier1" "mouser"
 			(at 109.22 127 0)
 			(effects
 				(font
