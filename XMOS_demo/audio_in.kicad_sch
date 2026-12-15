@@ -4126,7 +4126,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" "595-OPA340NA/250G4 "
+		(property "SPN1" "595-OPA340NA/3K "
 			(at 154.94 129.54 0)
 			(effects
 				(font
