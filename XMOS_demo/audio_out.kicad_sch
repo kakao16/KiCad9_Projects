@@ -4018,7 +4018,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 171.45 78.994 90)
 			(effects
 				(font
@@ -4053,7 +4053,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 171.45 81.28 90)
 			(effects
 				(font
@@ -4062,7 +4062,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 171.45 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 171.45 81.28 90)
 			(effects
 				(font
@@ -4122,7 +4131,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 151.13 78.994 90)
 			(effects
 				(font
@@ -4157,7 +4166,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 151.13 81.28 90)
 			(effects
 				(font
@@ -4166,7 +4175,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 151.13 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 151.13 81.28 90)
 			(effects
 				(font
@@ -6296,7 +6314,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 171.45 71.374 90)
 			(effects
 				(font
@@ -6331,7 +6349,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 171.45 73.66 90)
 			(effects
 				(font
@@ -6340,7 +6358,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 171.45 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 171.45 73.66 90)
 			(effects
 				(font
@@ -6703,7 +6730,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 171.45 106.934 90)
 			(effects
 				(font
@@ -6738,7 +6765,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 171.45 109.22 90)
 			(effects
 				(font
@@ -6747,7 +6774,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 171.45 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 171.45 109.22 90)
 			(effects
 				(font
@@ -6977,7 +7013,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 151.13 71.628 90)
 			(effects
 				(font
@@ -7012,7 +7048,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 151.13 73.66 90)
 			(effects
 				(font
@@ -7021,7 +7057,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 151.13 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 151.13 73.66 90)
 			(effects
 				(font
@@ -7271,7 +7316,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 151.13 99.568 90)
 			(effects
 				(font
@@ -7306,7 +7351,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 151.13 101.6 90)
 			(effects
 				(font
@@ -7315,7 +7360,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 151.13 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 151.13 101.6 90)
 			(effects
 				(font
@@ -8877,7 +8931,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 171.45 99.06 90)
 			(effects
 				(font
@@ -8912,7 +8966,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 171.45 101.6 90)
 			(effects
 				(font
@@ -8921,7 +8975,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 171.45 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 171.45 101.6 90)
 			(effects
 				(font
@@ -8981,7 +9044,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 151.13 107.188 90)
 			(effects
 				(font
@@ -9016,7 +9079,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "594-ACASA2002S2002AT "
 			(at 151.13 109.22 90)
 			(effects
 				(font
@@ -9025,7 +9088,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 151.13 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ACASA2002S2002P1AT "
 			(at 151.13 109.22 90)
 			(effects
 				(font
