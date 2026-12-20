@@ -2786,7 +2786,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 91.44 45.72 0)
 			(effects
 				(font
@@ -2795,7 +2795,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 91.44 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 91.44 45.72 0)
 			(effects
 				(font
@@ -2871,7 +2880,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 106.68 142.24 90)
 			(effects
 				(font
@@ -2880,7 +2889,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 106.68 142.24 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 106.68 142.24 90)
 			(effects
 				(font
@@ -2956,7 +2974,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 91.44 132.08 0)
 			(effects
 				(font
@@ -2965,7 +2983,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 91.44 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 91.44 132.08 0)
 			(effects
 				(font
@@ -3948,7 +3975,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 91.44 91.44 0)
 			(effects
 				(font
@@ -3957,7 +3984,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 91.44 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 91.44 91.44 0)
 			(effects
 				(font
@@ -4034,7 +4070,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 104.14 99.06 90)
 			(effects
 				(font
@@ -4043,7 +4079,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 104.14 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 104.14 99.06 90)
 			(effects
 				(font
@@ -5329,7 +5374,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 104.14 53.34 90)
 			(effects
 				(font
@@ -5338,7 +5383,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 104.14 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 104.14 53.34 90)
 			(effects
 				(font

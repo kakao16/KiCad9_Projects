@@ -9708,7 +9708,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 121.92 38.1 0)
 			(effects
 				(font
@@ -9717,7 +9717,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 121.92 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 121.92 38.1 0)
 			(effects
 				(font
@@ -9898,7 +9907,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA3E2X7R1H104K "
 			(at 81.28 228.6 0)
 			(effects
 				(font
@@ -9907,7 +9916,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 81.28 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA3E2X7R1H104K080AA "
 			(at 81.28 228.6 0)
 			(effects
 				(font
@@ -10134,7 +10152,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 152.4 68.58 0)
 			(effects
 				(font
@@ -10143,7 +10161,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 152.4 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 152.4 68.58 0)
 			(effects
 				(font
@@ -10239,7 +10266,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 132.08 134.62 90)
 			(effects
 				(font
@@ -10248,7 +10275,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 132.08 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 132.08 134.62 90)
 			(effects
 				(font
@@ -10505,7 +10541,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 101.6 68.58 0)
 			(effects
 				(font
@@ -10514,7 +10550,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 101.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 101.6 68.58 0)
 			(effects
 				(font
@@ -10610,7 +10655,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA3E1X7R1E105K "
 			(at 167.64 101.6 0)
 			(effects
 				(font
@@ -10619,7 +10664,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 167.64 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA3E1X7R1E105K080AC "
 			(at 167.64 101.6 0)
 			(effects
 				(font
@@ -10780,7 +10834,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 160.02 215.9 90)
 			(effects
 				(font
@@ -10789,7 +10843,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 160.02 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 160.02 215.9 90)
 			(effects
 				(font
@@ -10885,7 +10948,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 132.08 68.58 0)
 			(effects
 				(font
@@ -10894,7 +10957,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 132.08 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 132.08 68.58 0)
 			(effects
 				(font
@@ -11084,7 +11156,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 165.1 223.52 90)
 			(effects
 				(font
@@ -11093,7 +11165,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 165.1 223.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 165.1 223.52 90)
 			(effects
 				(font
@@ -11285,7 +11366,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 172.72 38.1 0)
 			(effects
 				(font
@@ -11294,7 +11375,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 172.72 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 172.72 38.1 0)
 			(effects
 				(font
@@ -11550,7 +11640,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 162.56 68.58 0)
 			(effects
 				(font
@@ -11559,7 +11649,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 162.56 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 162.56 68.58 0)
 			(effects
 				(font
@@ -11871,7 +11970,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 228.6 93.98 0)
 			(effects
 				(font
@@ -11880,7 +11979,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 228.6 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 228.6 93.98 0)
 			(effects
 				(font
@@ -11976,7 +12084,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 142.24 38.1 0)
 			(effects
 				(font
@@ -11985,7 +12093,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 142.24 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 142.24 38.1 0)
 			(effects
 				(font
@@ -12081,7 +12198,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 101.6 38.1 0)
 			(effects
 				(font
@@ -12090,7 +12207,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 101.6 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 101.6 38.1 0)
 			(effects
 				(font
@@ -12316,7 +12442,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 238.76 68.58 0)
 			(effects
 				(font
@@ -12325,7 +12451,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 238.76 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 238.76 68.58 0)
 			(effects
 				(font
@@ -12486,7 +12621,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 152.4 38.1 0)
 			(effects
 				(font
@@ -12495,7 +12630,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 152.4 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 152.4 38.1 0)
 			(effects
 				(font
@@ -12742,7 +12886,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 121.92 68.58 0)
 			(effects
 				(font
@@ -12751,7 +12895,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 121.92 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 121.92 68.58 0)
 			(effects
 				(font
@@ -12831,7 +12984,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "576-SP0505BAHTG "
 			(at 149.86 233.68 0)
 			(effects
 				(font
@@ -12840,7 +12993,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 149.86 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SP0505BAHTG"
 			(at 149.86 233.68 0)
 			(effects
 				(font
@@ -13436,7 +13598,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 160.02 226.06 90)
 			(effects
 				(font
@@ -13445,7 +13607,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 160.02 226.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 160.02 226.06 90)
 			(effects
 				(font
@@ -13926,7 +14097,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 238.76 93.98 0)
 			(effects
 				(font
@@ -13935,7 +14106,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 238.76 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 238.76 93.98 0)
 			(effects
 				(font
@@ -14311,7 +14491,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 142.24 68.58 0)
 			(effects
 				(font
@@ -14320,7 +14500,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 142.24 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 142.24 68.58 0)
 			(effects
 				(font
@@ -14416,7 +14605,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 248.92 68.58 0)
 			(effects
 				(font
@@ -14425,7 +14614,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 248.92 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 248.92 68.58 0)
 			(effects
 				(font
@@ -14586,7 +14784,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 132.08 38.1 0)
 			(effects
 				(font
@@ -14595,7 +14793,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 132.08 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 132.08 38.1 0)
 			(effects
 				(font
@@ -14671,7 +14878,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 160.02 220.98 90)
 			(effects
 				(font
@@ -14680,7 +14887,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 160.02 220.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 160.02 220.98 90)
 			(effects
 				(font
@@ -14776,7 +14992,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 218.44 93.98 0)
 			(effects
 				(font
@@ -14785,7 +15001,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 218.44 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 218.44 93.98 0)
 			(effects
 				(font
@@ -14926,7 +15151,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "71-RCA06030000ZSEASR "
 			(at 165.1 218.44 90)
 			(effects
 				(font
@@ -14935,7 +15160,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 165.1 218.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RCA06030000ZSEASR "
 			(at 165.1 218.44 90)
 			(effects
 				(font
@@ -15438,7 +15672,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 172.72 68.58 0)
 			(effects
 				(font
@@ -15447,7 +15681,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 172.72 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 172.72 68.58 0)
 			(effects
 				(font
@@ -15543,7 +15786,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 111.76 38.1 0)
 			(effects
 				(font
@@ -15552,7 +15795,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 111.76 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 111.76 38.1 0)
 			(effects
 				(font
@@ -15778,7 +16030,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 162.56 38.1 0)
 			(effects
 				(font
@@ -15787,7 +16039,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 162.56 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 162.56 38.1 0)
 			(effects
 				(font
@@ -16074,7 +16335,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 228.6 68.58 0)
 			(effects
 				(font
@@ -16083,7 +16344,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 228.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 228.6 68.58 0)
 			(effects
 				(font
@@ -16463,7 +16733,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA3E2X7R1H104K "
 			(at 71.12 228.6 0)
 			(effects
 				(font
@@ -16472,7 +16742,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 71.12 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA3E2X7R1H104K080AA "
 			(at 71.12 228.6 0)
 			(effects
 				(font
@@ -16814,7 +17093,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 111.76 68.58 0)
 			(effects
 				(font
@@ -16823,7 +17102,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 111.76 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 111.76 68.58 0)
 			(effects
 				(font
@@ -17133,7 +17421,7 @@
 				(hide yes)
 			)
 		)
-		(property "SPN1" ""
+		(property "SPN1" "810-CGA2B1X7R1C104K "
 			(at 218.44 68.58 0)
 			(effects
 				(font
@@ -17142,7 +17430,16 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier1" ""
+		(property "Supplier1" "mouser"
+			(at 218.44 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA2B1X7R1C104K050BC "
 			(at 218.44 68.58 0)
 			(effects
 				(font
